@@ -243,7 +243,7 @@ python -m playwright install chromium
 pytest -m e2e
 ```
 
-La integración continua (GitHub Actions) corre flake8, las pruebas con cobertura, `pip-audit` y las pruebas en el navegador en cada push y pull request, en cualquier rama. Además, **Dependabot** abre cada semana un pull request para actualizar las dependencias de Python y de GitHub Actions.
+La integración continua (GitHub Actions) corre flake8, las pruebas con cobertura, `pip-audit` y las pruebas en el navegador en cada push y pull request, en cualquier rama. Las dependencias se actualizan a mano.
 
 ## 🗃 Migraciones
 ```sh
